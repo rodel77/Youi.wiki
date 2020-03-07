@@ -6,7 +6,7 @@ They are "tags" applied to items, for example, say you have an UI with basic nav
 
 ## For Users
 
-While you are [editing](wiki/Editing) an UI you can use `/youi placeholder list` to see the list of available placeholders.
+While you are [editing](../Editing) an UI you can use `/youi placeholder list` to see the list of available placeholders.
 
 If you want to add a placeholder to an item just put it in your hand and use `/youi placeholder add <placeholder-name>`, you item will look something like this:
 
